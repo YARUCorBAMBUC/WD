@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Контакти</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="m-page">
+  <header class="m-header">
+    <div class="m-brand">
+      <span class="m-brand-name">Травосвіт</span>
+      <span class="m-brand-sub">Контактна інформація</span>
+    </div>
+    <a href="hs-m-side.html">
+      <button class="m-hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </a>
+  </header>
+
+  <main class="m-content">
+    <h1 style="font-size:32px;font-weight:700;color:var(--c-dark)">Контакти та доставка</h1>
+    <p style="font-size:15px;color:var(--c-muted);line-height:1.6">Зв'яжіться з нами зручним способом або залиште запит через форму нижче.</p>
+
+    <div class="m-contact-grid">
+      <div class="m-contact-card" style="background:#f7f5ef">
+        <div style="font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--c-subtle);font-weight:700">Телефон</div>
+        <a href="tel:+380671234567" style="font-size:14px;color:var(--c-dark);text-decoration:none">+380 67 123 45 67</a>
+      </div>
+      <div class="m-contact-card" style="background:var(--c-purple-bg)">
+        <div style="font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#6b5a92;font-weight:700">Email</div>
+        <a href="mailto:hello@travy.com.ua" style="font-size:14px;color:var(--c-dark);text-decoration:none">hello@travy.com.ua</a>
+      </div>
+      <div class="m-contact-card" style="background:var(--c-green-bg)">
+        <div style="font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#5a7855;font-weight:700">Доставка</div>
+        <span style="font-size:14px;color:var(--c-dark)">1–3 дні по Україні</span>
+      </div>
+      <div class="m-contact-card" style="background:#f7f5ef">
+        <div style="font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--c-subtle);font-weight:700">Оплата</div>
+        <span style="font-size:14px;color:var(--c-dark)">Картка / післяплата</span>
+      </div>
+    </div>
+
+    <div style="background:#fff;border:1px solid var(--c-border);border-radius:var(--radius-lg);padding:20px;display:flex;flex-direction:column;gap:14px">
+      <h2 style="font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--c-dark)">Написати нам</h2>
+      <input class="m-form-input" type="text" placeholder="Ваше ім'я" id="m-name" required>
+      <input class="m-form-input" type="text" placeholder="Телефон або email" id="m-contact" required>
+      <textarea class="m-form-textarea" placeholder="Хочу підібрати трав'яний набір..." id="m-message" required></textarea>
+      <button class="btn btn-purple" style="width:100%;padding:16px" onclick="submitMForm()">Надіслати запит</button>
+    </div>
+
+    <img src="images/rectangle-798.png" alt="Доставка" style="border-radius:20px;width:100%">
+
+    <div class="m-how-box">
+      <div class="m-how-title">Як це працює</div>
+      <div class="m-how-step">1. Обираєте збір у каталозі.</div>
+      <div class="m-how-step">2. Залишаєте заявку або оформлюєте замовлення.</div>
+      <div class="m-how-step">3. Ми швидко пакуємо й відправляємо.</div>
+      <div class="m-how-note">Доставка Новою Поштою по всій Україні. Мінімальне замовлення від 150 ₴.</div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast">✓ Запит надіслано!</div>
+<script>
+function submitMForm() {
+  const n = document.getElementById('m-name');
+  const c = document.getElementById('m-contact');
+  if (!n.value || !c.value) { alert('Заповніть обов\'язкові поля'); return; }
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  n.value = ''; c.value = ''; document.getElementById('m-message').value = '';
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+</script>
+</body>
+</html>

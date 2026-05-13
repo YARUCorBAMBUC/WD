@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Каталог</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="site-card">
+    <nav class="nav">
+      <div class="nav-brand">
+        <span class="nav-brand-name">Травосвіт</span>
+        <span class="nav-brand-sub">Сторінка 2 · Каталог</span>
+      </div>
+      <div class="nav-links">
+        <a href="hs-home.html" class="nav-link">Головна</a>
+        <a href="hs-catalog.html" class="nav-link active">Каталог</a>
+        <a href="hs-product.html" class="nav-link">Товар</a>
+        <a href="hs-about.html" class="nav-link">Про нас</a>
+        <a href="hs-contact.html" class="nav-link">Контакти</a>
+      </div>
+      <button class="btn btn-secondary" onclick="alert('Фільтри в розробці')">Фільтри</button>
+    </nav>
+
+    <div class="catalog-layout" style="flex:1">
+      <aside class="sidebar">
+        <div class="sidebar-title">Фільтри</div>
+        <div class="filter-group">
+          <div class="filter-label">Призначення</div>
+          <div class="filter-tags">
+            <button class="filter-tag" onclick="filterToggle(this)">Сон</button>
+            <button class="filter-tag" onclick="filterToggle(this)">Енергія</button>
+            <button class="filter-tag" onclick="filterToggle(this)">Імунітет</button>
+            <button class="filter-tag" onclick="filterToggle(this)">Щоденно</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-label">Формат</div>
+          <ul class="filter-list">
+            <li>• Листовий чай</li>
+            <li>• Трав'яний збір</li>
+            <li>• Подарункові набори</li>
+          </ul>
+        </div>
+        <div class="tip-box">
+          <span class="tip-label">Порада</span>
+          <p class="tip-text">Для першого замовлення підійде збір «Лавандовий спокій».</p>
+        </div>
+      </aside>
+
+      <main class="catalog-main">
+        <div class="catalog-header">
+          <h1 class="catalog-title">Каталог трав і сумішей</h1>
+          <div class="catalog-tabs">
+            <button class="btn btn-primary tab-btn active" data-tab="all">Чаї</button>
+            <button class="btn btn-secondary tab-btn" data-tab="mix">Суміші</button>
+            <button class="btn btn-secondary tab-btn" data-tab="gift">Подарунки</button>
+          </div>
+        </div>
+
+        <div class="featured-product">
+          <img src="images/rectangle-155.png" alt="Лавандовий спокій — хіт продажу">
+        </div>
+
+        <div class="products-grid">
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-159.png" alt="Лавандовий спокій">
+            <div class="product-card-body">
+              <div class="product-name">Лавандовий спокій</div>
+              <div class="product-desc">М'який вечірній збір із лавандою, мелісою та ромашкою.</div>
+              <div class="product-footer">
+                <span class="product-price">245 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-171.png" alt="Зелений тонус">
+            <div class="product-card-body">
+              <div class="product-name">Зелений тонус</div>
+              <div class="product-desc">Бадьора суміш для ранку з м'ятою та шавлією.</div>
+              <div class="product-footer">
+                <span class="product-price">219 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-182.png" alt="Квітковий ранок">
+            <div class="product-card-body">
+              <div class="product-name">Квітковий ранок</div>
+              <div class="product-desc">Легка ароматна суміш для повільного ранку.</div>
+              <div class="product-footer">
+                <span class="product-price">198 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-193.png" alt="Теплий вечір">
+            <div class="product-card-body">
+              <div class="product-name">Теплий вечір</div>
+              <div class="product-desc">Домашній збір із ніжним смаком та м'яким ароматом.</div>
+              <div class="product-footer">
+                <span class="product-price">229 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-204.png" alt="Лісова м'ята">
+            <div class="product-card-body">
+              <div class="product-name">Лісова м'ята</div>
+              <div class="product-desc">Освіжаюча суміш для ясності та спокою.</div>
+              <div class="product-footer">
+                <span class="product-price">205 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+          <a href="hs-product.html" class="product-card" style="text-decoration:none;color:inherit">
+            <img src="images/rectangle-215.png" alt="Подарунковий набір">
+            <div class="product-card-body">
+              <div class="product-name">Подарунковий набір</div>
+              <div class="product-desc">Невеликий набір популярних зборів у м'якій подачі.</div>
+              <div class="product-footer">
+                <span class="product-price">489 ₴</span>
+                <button class="btn btn-primary" style="padding:10px 18px;font-size:13px">Деталі</button>
+              </div>
+            </div>
+          </a>
+        </div>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <p class="footer-headline">Travosvit — турбота, яку відчуваєш у кожній деталі.</p>
+        <p class="footer-copy">© 2026 Travosvit. Усі права захищені.</p>
+      </div>
+      <div class="footer-contacts">
+        <div class="footer-contact-card tan">
+          <span class="footer-contact-label">Телефон</span>
+          <span class="footer-contact-val">+380 67 123 45 67</span>
+        </div>
+        <div class="footer-contact-card purple">
+          <span class="footer-contact-label">Email</span>
+          <span class="footer-contact-val">hello@travy.com.ua</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast">Додано до кошика!</div>
+<script>
+function filterToggle(el) { el.classList.toggle('active'); }
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active', 'btn-primary'); b.classList.add('btn-secondary'); });
+    this.classList.add('active', 'btn-primary'); this.classList.remove('btn-secondary');
+  });
+});
+</script>
+</body>
+</html>

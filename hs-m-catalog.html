@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Каталог</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="m-page">
+  <header class="m-header">
+    <div class="m-brand">
+      <span class="m-brand-name">Травосвіт</span>
+      <span class="m-brand-sub">Каталог</span>
+    </div>
+    <a href="hs-m-side.html">
+      <button class="m-hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </a>
+  </header>
+
+  <main class="m-content">
+    <div>
+      <h1 style="font-size:30px;font-weight:700;color:var(--c-dark);margin-bottom:6px">Каталог</h1>
+      <p style="font-size:15px;color:var(--c-muted)">Натуральні трав'яні чаї та суміші ручного збору.</p>
+    </div>
+
+    <div class="m-tabs">
+      <button class="m-tab active" onclick="setTab(this,'all')">Чаї</button>
+      <button class="m-tab" onclick="setTab(this,'mix')">Суміші</button>
+      <button class="m-tab" onclick="setTab(this,'gift')">Подарунки</button>
+      <button class="m-tab" onclick="setTab(this,'home')">Для дому</button>
+    </div>
+
+    <img src="images/rectangle-593.png" alt="Каталог" style="border-radius:18px;width:100%">
+
+    <div class="m-tip">
+      <span class="m-tip-label">Порада</span>
+      <p class="m-tip-text">Для першого замовлення підійде збір «Лавандовий спокій» — м'який і ароматний. Підходить для задання атмосфери комфорту та спокою і дуже добре смакує!</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-599.png" alt="Лавандовий спокій">
+        <div class="m-product-body">
+          <div class="m-product-name">Лавандовий спокій</div>
+          <div class="m-product-desc">М'який вечірній збір із лавандою та ромашкою.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">245 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-610.png" alt="Зелений тонус">
+        <div class="m-product-body">
+          <div class="m-product-name">Зелений тонус</div>
+          <div class="m-product-desc">Бадьора суміш для ранку з м'ятою та шавлією.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">219 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-622.png" alt="Квітковий ранок">
+        <div class="m-product-body">
+          <div class="m-product-name">Квітковий ранок</div>
+          <div class="m-product-desc">Легка ароматна суміш для повільного ранку.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">198 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-633.png" alt="Теплий вечір">
+        <div class="m-product-body">
+          <div class="m-product-name">Теплий вечір</div>
+          <div class="m-product-desc">Домашній збір із ніжним смаком та м'яким ароматом.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">229 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-645.png" alt="Лісова м'ята">
+        <div class="m-product-body">
+          <div class="m-product-name">Лісова м'ята</div>
+          <div class="m-product-desc">Освіжаюча суміш для ясності та спокою.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">205 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="hs-m-product.html" class="m-product-card" style="text-decoration:none;color:inherit">
+        <img src="images/rectangle-656.png" alt="Подарунковий набір">
+        <div class="m-product-body">
+          <div class="m-product-name">Подарунковий набір</div>
+          <div class="m-product-desc">М'яка подача популярних зборів у святковій упаковці.</div>
+          <div class="m-product-footer">
+            <span class="m-product-price">489 ₴</span>
+            <button class="btn btn-primary" style="padding:8px 14px;font-size:12px">Деталі</button>
+          </div>
+        </div>
+      </a>
+    </div>
+  </main>
+</div>
+<script>
+function setTab(el, tab) {
+  document.querySelectorAll('.m-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>

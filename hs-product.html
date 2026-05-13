@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Лавандовий спокій</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="site-card">
+    <nav class="nav">
+      <div class="nav-brand">
+        <span class="nav-brand-name">Травосвіт</span>
+        <span class="nav-brand-sub">Сторінка 3 · Товар</span>
+      </div>
+      <div class="nav-links">
+        <a href="hs-home.html" class="nav-link">Головна</a>
+        <a href="hs-catalog.html" class="nav-link">Каталог</a>
+        <a href="hs-product.html" class="nav-link active">Товар</a>
+        <a href="hs-about.html" class="nav-link">Про нас</a>
+        <a href="hs-contact.html" class="nav-link">Контакти</a>
+      </div>
+      <a href="hs-contact.html" class="btn btn-secondary">До кошика</a>
+    </nav>
+
+    <section class="product-layout">
+      <div>
+        <div class="product-image-wrap">
+          <img src="images/rectangle-274.png" alt="Лавандовий спокій">
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <span class="product-badge">Хіт продажу</span>
+        <h1 class="product-title">Лавандовий спокій</h1>
+        <p class="product-info-desc">М'який вечірній збір для спокою, відпочинку та теплого домашнього ритуалу. Смак ніжний, аромат легкий і квітковий.</p>
+        <div class="product-price-big">245 ₴</div>
+
+        <div class="ingredients-box">
+          <div class="text-subtle">Склад</div>
+          <ul class="ingredients-list">
+            <li>• лаванда</li>
+            <li>• ромашка</li>
+            <li>• меліса</li>
+            <li>• м'ята</li>
+          </ul>
+        </div>
+
+        <div class="meta-row">
+          <div class="meta-box">
+            <span class="meta-label">Вага</span>
+            <span class="meta-val">80 г</span>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Формат</span>
+            <span class="meta-val">листовий чай</span>
+          </div>
+        </div>
+
+        <button class="add-to-cart" onclick="addToCart()">Додати в кошик</button>
+        <p class="delivery-info">Доставка по Україні 1–3 дні. Оплата карткою або при отриманні.</p>
+
+        <div class="similar-section">
+          <div class="similar-title">Схожі товари</div>
+          <div class="similar-list">
+            <a href="hs-product.html" class="similar-item" style="text-decoration:none;color:inherit">
+              <img src="images/rectangle-311.png" alt="Зелений тонус">
+              <div><div class="similar-item-name">Зелений тонус</div><div class="similar-item-price">219 ₴</div></div>
+            </a>
+            <a href="hs-product.html" class="similar-item" style="text-decoration:none;color:inherit">
+              <img src="images/rectangle-316.png" alt="Квітковий ранок">
+              <div><div class="similar-item-name">Квітковий ранок</div><div class="similar-item-price">198 ₴</div></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <p class="footer-headline">Travosvit — турбота, яку відчуваєш у кожній деталі.</p>
+        <p class="footer-copy">© 2026 Travosvit. Усі права захищені.</p>
+      </div>
+      <div class="footer-contacts">
+        <div class="footer-contact-card tan">
+          <span class="footer-contact-label">Телефон</span>
+          <span class="footer-contact-val">+380 67 123 45 67</span>
+        </div>
+        <div class="footer-contact-card purple">
+          <span class="footer-contact-label">Email</span>
+          <span class="footer-contact-val">hello@travy.com.ua</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast">✓ Додано до кошика!</div>
+<script>
+function addToCart() {
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+</script>
+</body>
+</html>

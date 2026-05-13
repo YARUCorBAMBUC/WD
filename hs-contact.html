@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Контакти</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="site-card">
+    <nav class="nav">
+      <div class="nav-brand">
+        <span class="nav-brand-name">Травосвіт</span>
+        <span class="nav-brand-sub">Сторінка 5 · Контакти</span>
+      </div>
+      <div class="nav-links">
+        <a href="hs-home.html" class="nav-link">Головна</a>
+        <a href="hs-catalog.html" class="nav-link">Каталог</a>
+        <a href="hs-product.html" class="nav-link">Товар</a>
+        <a href="hs-about.html" class="nav-link">Про нас</a>
+        <a href="hs-contact.html" class="nav-link active">Контакти</a>
+      </div>
+      <button class="btn btn-secondary" onclick="scrollToForm()">Написати</button>
+    </nav>
+
+    <section class="contact-layout">
+      <div class="contact-info">
+        <div>
+          <h1 class="contact-title">Контакти та доставка</h1>
+          <p class="contact-sub">Зробимо все для Вашого комфорту, здоров'я та посмішок</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card tan">
+            <span class="contact-card-label">Телефон</span>
+            <a href="tel:+380671234567" class="contact-card-val" style="color:inherit">+380 67 123 45 67</a>
+          </div>
+          <div class="contact-card purple">
+            <span class="contact-card-label">Email</span>
+            <a href="mailto:hello@travy.com.ua" class="contact-card-val" style="color:inherit">hello@travy.com.ua</a>
+          </div>
+          <div class="contact-card green">
+            <span class="contact-card-label">Доставка</span>
+            <span class="contact-card-val">1–3 дні по Україні</span>
+          </div>
+          <div class="contact-card tan">
+            <span class="contact-card-label">Оплата</span>
+            <span class="contact-card-val">Картка / післяплата</span>
+          </div>
+        </div>
+
+        <form class="contact-form-wrap" id="contact-form" onsubmit="submitForm(event)">
+          <div class="form-field">
+            <label for="name">Ваше ім'я</label>
+            <input id="name" class="form-input" type="text" placeholder="Ваше ім'я" required>
+          </div>
+          <div class="form-field">
+            <label for="contact">Телефон або email</label>
+            <input id="contact" class="form-input" type="text" placeholder="Телефон або email" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Повідомлення</label>
+            <textarea id="message" class="form-textarea" placeholder="Хочу підібрати трав'яний набір..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-purple" style="width:fit-content;padding:16px 28px">Надіслати запит</button>
+        </form>
+      </div>
+
+      <div class="contact-side">
+        <div class="product-image-wrap">
+          <img src="images/rectangle-486.png" alt="Доставка Травосвіт">
+        </div>
+
+        <div class="how-it-works">
+          <div class="how-title">Як це працює</div>
+          <div class="how-steps">
+            <div class="how-step">1. Обираєте збір у каталозі.</div>
+            <div class="how-step">2. Залишаєте заявку або оформлюєте замовлення.</div>
+            <div class="how-step">3. Ми швидко пакуємо й відправляємо.</div>
+          </div>
+          <div class="how-note">Доставка Новою Поштою по всій Україні. Мінімальне замовлення від 150 ₴.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <p class="footer-headline">Travosvit — турбота, яку відчуваєш у кожній деталі.</p>
+        <p class="footer-copy">© 2026 Travosvit. Усі права захищені.</p>
+      </div>
+      <div class="footer-contacts">
+        <div class="footer-contact-card tan">
+          <span class="footer-contact-label">Телефон</span>
+          <span class="footer-contact-val">+380 67 123 45 67</span>
+        </div>
+        <div class="footer-contact-card purple">
+          <span class="footer-contact-label">Email</span>
+          <span class="footer-contact-val">hello@travy.com.ua</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast">✓ Запит надіслано!</div>
+<script>
+function scrollToForm() { document.getElementById('contact-form').scrollIntoView({behavior:'smooth'}); }
+function submitForm(e) {
+  e.preventDefault();
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  e.target.reset();
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+</script>
+</body>
+</html>

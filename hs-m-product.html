@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Травосвіт — Лавандовий спокій</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="m-page">
+  <header class="m-header">
+    <div class="m-brand">
+      <span class="m-brand-name">Травосвіт</span>
+      <span class="m-brand-sub">Товар</span>
+    </div>
+    <a href="hs-m-side.html">
+      <button class="m-hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </a>
+  </header>
+
+  <main class="m-content">
+    <img src="images/rectangle-678.png" alt="Лавандовий спокій" style="border-radius:20px;width:100%">
+
+    <span class="m-badge">Хіт продажу</span>
+    <h1 class="m-product-title">Лавандовий спокій</h1>
+    <p style="font-size:15px;color:var(--c-muted);line-height:1.65">М'який вечірній збір для спокою та відпочинку. Ніжний аромат лаванди, ромашки та меліси наповнює теплом.</p>
+    <div class="m-product-price-big">245 ₴</div>
+
+    <div class="m-ingredients-box">
+      <div class="text-subtle" style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--c-subtle);font-weight:700">Склад</div>
+      <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+        <span style="font-size:15px;color:var(--c-dark)">• лаванда</span>
+        <span style="font-size:15px;color:var(--c-dark)">• ромашка</span>
+        <span style="font-size:15px;color:var(--c-dark)">• меліса</span>
+        <span style="font-size:15px;color:var(--c-dark)">• м'ята</span>
+      </div>
+    </div>
+
+    <div class="m-meta-row">
+      <div class="m-meta-box">
+        <span style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--c-subtle);font-weight:700">Вага</span>
+        <span style="font-size:15px;color:var(--c-dark)">80 г</span>
+      </div>
+      <div class="m-meta-box">
+        <span style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--c-subtle);font-weight:700">Формат</span>
+        <span style="font-size:15px;color:var(--c-dark)">листовий чай</span>
+      </div>
+    </div>
+
+    <button class="m-add-btn" onclick="addToCart()">Додати в кошик</button>
+    <p style="font-size:13px;color:var(--c-gray);text-align:center">Доставка по Україні 1–3 дні. Оплата карткою або при отриманні.</p>
+
+    <div>
+      <h2 style="font-size:20px;font-weight:700;color:var(--c-dark);margin-bottom:14px">Схожі товари</h2>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <a href="hs-m-product.html" class="m-similar-item" style="text-decoration:none;color:inherit">
+          <img src="images/rectangle-708.png" alt="Зелений тонус">
+          <div><div style="font-size:14px;color:var(--c-dark);font-weight:600">Зелений тонус</div><div style="font-size:13px;color:var(--c-muted)">219 ₴</div></div>
+        </a>
+        <a href="hs-m-product.html" class="m-similar-item" style="text-decoration:none;color:inherit">
+          <img src="images/rectangle-713.png" alt="Квітковий ранок">
+          <div><div style="font-size:14px;color:var(--c-dark);font-weight:600">Квітковий ранок</div><div style="font-size:13px;color:var(--c-muted)">198 ₴</div></div>
+        </a>
+        <a href="hs-m-product.html" class="m-similar-item" style="text-decoration:none;color:inherit">
+          <img src="images/rectangle-718.png" alt="Теплий вечір">
+          <div><div style="font-size:14px;color:var(--c-dark);font-weight:600">Теплий вечір</div><div style="font-size:13px;color:var(--c-muted)">229 ₴</div></div>
+        </a>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast">✓ Додано до кошика!</div>
+<script>
+function addToCart() {
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+</script>
+</body>
+</html>
